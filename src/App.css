@@ -1,0 +1,70 @@
+
+.container {
+  text-align: center;
+  padding: 30px;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  color: darkblue;
+  font-size: 36px;
+  margin-bottom: 30px;
+}
+
+.carousel {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+
+.carousel img {
+  width: 600px;
+  max-width: 75%;
+  height: 350px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px gray;
+}
+
+.arrow {
+  background-color: #1683f8;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  padding: 15px;
+  cursor: pointer;
+  font-size: 20px;
+}
+
+.buttons {
+  margin-top: 20px;
+}
+
+.buttons button {
+  padding: 12px 25px;
+  margin: 10px;
+  background-color: blue;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+button:hover {
+  background-color: darkblue;
+}
+
+.counter {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+footer {
+  margin-top: 35px;
+  padding: 18px;
+  background-color: #e5e7eb;
+  font-weight: bold;
+  border-radius: 8px;
+}
